@@ -65,4 +65,4 @@ The camp requires Laravel 12, Blade, Tailwind CSS, JavaScript where necessary, a
 
 Do not treat assumptions as approved requirements. The client will explain the business needs; you are responsible for proposing the technical solution. Use fictional demonstration data only.
 
-For the full development process, refer to the [Software Development Process Guide](../../guidelines/02-software-development-process.md).
+For the full development process, refer to the [Software Development Process Guide](../guidelines/02-software-development-process.md).
